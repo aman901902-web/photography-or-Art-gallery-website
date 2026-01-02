@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Login - Vision studio</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* Small form-specific styles */
+    .login-wrap {
+      max-width: 420px;
+      margin: 40px auto;
+      padding: 20px;
+      border: 1px solid #6c63ff;
+      border-radius: 8px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, .04);
+    }
+
+    .login-wrap h2 {
+      margin: 0 0 12px 0;
+    }
+
+    .form-row {
+      margin-bottom: 12px;
+    }
+
+    input[type="email"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px 12px;
+      border: 1px solid #6c63ff;
+      border-radius: 6px;
+    }
+
+    .form-actions {
+      display: flex;
+      gap: 10px;
+      justify-content: flex-end;
+    }
+    .btn.btn-primary {
+      background-color: #6c63ff;
+    }
+
+    @media (max-width:420px) {
+      .login-wrap {
+        margin: 16px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="login-wrap">
+    <h2>Sign in to Vision studio</h2>
+    <form action="#" method="post">
+      <div class="form-row">
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" required>
+      </div>
+      <div class="form-row">
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" required>
+      </div>
+      <div class="form-row">
+        <input type="checkbox" id="remember" name="remember">
+        <label for="remember"> Remember me</label>
+      </div>
+      <div class="form-actions">
+        <a href="index.html" class="btn btn-outline">Back</a>
+        <button class="btn btn-primary" type="submit">Sign In</button>
+      </div>
+    </form>
+  </div>
+</body>
+
+</html>
